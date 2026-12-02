@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Special Day For You ♡</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- FLOATING BACKGROUND -->
+    <div class="floating-container" id="floating"></div>
+
+    <!-- INTRO SCREEN -->
+    <section class="intro screen" id="intro">
+
+        <div class="intro-decor decor-one">✿</div>
+        <div class="intro-decor decor-two">♡</div>
+        <div class="intro-decor decor-three">✧</div>
+
+        <div class="intro-content">
+
+            <p class="eyebrow">A LITTLE SURPRISE FOR SOMEONE SPECIAL</p>
+
+            <div class="envelope-wrapper" id="envelope">
+
+                <div class="envelope">
+                    <div class="envelope-back"></div>
+
+                    <div class="envelope-letter">
+                        <span>For You ♡</span>
+                    </div>
+
+                    <div class="envelope-front"></div>
+                    <div class="envelope-flap"></div>
+
+                    <div class="envelope-heart">♥</div>
+                </div>
+
+            </div>
+
+            <h1>Hey, Birthday Girl!</h1>
+
+            <p class="intro-description">
+                Someone has something special for you...
+            </p>
+
+            <button class="primary-btn" id="openBtn">
+                Open Me! 💌
+            </button>
+
+            <p class="small-note">Made with lots of love ♡</p>
+
+        </div>
+    </section>
+
+
+    <!-- MAIN WEBSITE -->
+    <main class="main-content hidden" id="main">
+
+        <!-- NAVIGATION -->
+        <nav class="navbar">
+            <div class="nav-logo">little things ♡</div>
+            <div class="nav-tag">A special day</div>
+        </nav>
+
+
+        <!-- HERO -->
+        <section class="hero section">
+
+            <div class="hero-sticker sticker-star">✦</div>
+            <div class="hero-sticker sticker-flower">🌼</div>
+
+            <p class="eyebrow">TODAY IS YOUR DAY!</p>
+
+            <h1>
+                Happy Birthday,
+                <span id="heroName">Beautiful!</span>
+            </h1>
+
+            <div class="hero-cake">🎂</div>
+
+            <p class="hero-description">
+                Another year, another chapter,
+                and a million reasons to celebrate you.
+            </p>
+
+            <div class="hero-date">A DAY MADE JUST FOR YOU ♡</div>
+
+            <a href="#memories" class="scroll-btn">
+                Let's celebrate ↓
+            </a>
+
+        </section>
+
+
+        <!-- BIRTHDAY MESSAGE -->
+        <section class="message-section section">
+
+            <div class="section-label">01 — A LITTLE MESSAGE</div>
+
+            <div class="message-card">
+
+                <div class="card-decoration">✿</div>
+
+                <p class="script-text">To my favorite person,</p>
+
+                <h2>HAPPY 18th BIRTHDAY!</h2>
+
+                <p>
+                    KAKA SELAMAT ULANG TAHUN YANG KE-18 KAKA!
+                    Aku harap kaka baca ini sambil ketawa ya biar nda sedih :>
+                </p>
+
+                <p>
+                    SELAMAT SKROLING KAKA!
+                </p>
+
+                <div class="card-signature">
+                    With love, always ♡
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PHOTO GALLERY -->
+        <section class="gallery-section section" id="memories">
+
+            <div class="section-label">02 — OUR LITTLE MEMORIES</div>
+
+            <h2>Galeri Muella</h2>
+
+            <p class="section-description">
+                Foto-foto kita bedua
+            </p>
+
+            <div class="gallery">
+
+                <div class="polaroid rotate-left">
+                    <img src="images/photo1.jpeg" alt="Our memory 1">
+                    <p>melettt</p>
+                </div>
+
+                <div class="polaroid rotate-right">
+                    <img src="images/photo2.jpeg" alt="Our memory 2">
+                    <p>ganteng dan cantik</p>
+                </div>
+
+                <div class="polaroid rotate-right">
+                    <img src="images/photo3.jpeg" alt="Our memory 3">
+                    <p>kita sekalang</p>
+                </div>
+
+                <div class="polaroid rotate-left">
+                    <img src="images/photo4.jpeg" alt="Our memory 4">
+                    <p>mode jenggots</p>
+                </div>
+
+            </div>
+
+            <p class="gallery-hint">
+                Pencet potonya kakaaa ✨
+            </p>
+
+        </section>
+
+
+        <!-- PERSONAL LETTER -->
+        <section class="letter-section section">
+
+            <div class="section-label">03 — SOMETHING FROM ME</div>
+
+            <div class="letter-envelope">
+
+                <div class="letter-top">
+                    <span>♡</span>
+                    <span>A LETTER FOR YOU</span>
+                    <span>♡</span>
+                </div>
+
+                <h2>Ada lagi ni sayangku...</h2>
+
+                <p>
+                   INI DIA SURAT DARI AKU UNTUK KAKA TERCINTA
+                </p>
+
+                <button class="primary-btn" id="letterBtn">
+                    Read my letter 💗
+                </button>
+
+                <div class="personal-letter hidden" id="personalLetter">
+
+                    <p class="script-text">Dear <span id="letterName">you</span>,</p>
+
+                    <p>
+                        Selamat Ulang Tahun Sayangku! Di umur kaka yang ke-18 ini, 
+                        semoga kaka bisa selalu bahagia, diberkati dengan umur yang
+                        panjang, kesuksesan, dan kesenangan dimanapun kaka berada :>
+                    </p>
+
+                    <p>
+                       Terimakasih udah jadi orang yang mau bertahan sama aku kak, we've
+                       passed 2 years and now walking on our 3rd years. I hope we will 
+                       always be together.
+                    </p>
+
+                    <p>
+                       Sekali lagi selamat ulang tahun kaka manisku. Aku cinta kamu pake banget
+                       MWAMWAMWA
+                    </p>
+
+                    <p>
+                        Your Boyfriend, with love❤️
+                    </p>
+
+                    <div class="card-signature">
+                        Yours, ♡
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL SURPRISE -->
+        <section class="final-section section">
+
+            <div class="final-stars">✧ ✦ ✧</div>
+
+            <h2>One last wish...</h2>
+
+            <p>
+                May your smile never run out of reasons.
+                Here's to another beautiful year! ♡
+            </p>
+
+            <button class="primary-btn" id="surpriseBtn">
+                Make a wish! ✨
+            </button>
+
+            <div class="final-message hidden" id="finalMessage">
+                <div class="big-heart">💗</div>
+                <h2>You are loved!</h2>
+                <p>Happy birthday once again! ♡</p>
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+            <p>Made with ♡, especially for you.</p>
+            <span>© A little birthday surprise</span>
+        </footer>
+
+    </main>
+
+
+    <!-- PHOTO LIGHTBOX -->
+    <div class="lightbox hidden" id="lightbox">
+
+        <button class="close-lightbox" id="closeLightbox">×</button>
+
+        <img id="lightboxImage" src="" alt="Enlarged memory">
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
